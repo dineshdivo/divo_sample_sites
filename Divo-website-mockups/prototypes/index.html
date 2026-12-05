@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divo website: four directions</title>
+<style>
+  :root { --red:#ED1C24; --ink:#111318; --mute:#667085; --line:#E6E8EC; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; color:var(--ink); background:#F6F7F9; }
+  header { max-width:1120px; margin:0 auto; padding:56px 24px 24px; }
+  header img { height:44px; display:block; margin-bottom:28px; }
+  h1 { font-size:clamp(28px,4vw,44px); line-height:1.1; margin:0 0 10px; letter-spacing:-0.02em; }
+  header p { margin:0; color:var(--mute); max-width:60ch; }
+  main { max-width:1120px; margin:0 auto; padding:16px 24px 72px; display:grid; gap:20px; grid-template-columns:repeat(4,1fr); }
+  @media (max-width:1080px){ main { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:600px){ main { grid-template-columns:1fr; } }
+  .card { background:#fff; border:1px solid var(--line); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; }
+  .swatch { height:150px; display:flex; align-items:flex-end; padding:18px; font-weight:700; font-size:22px; letter-spacing:-0.01em; }
+  .glass .swatch { color:#fff; background:
+      radial-gradient(120px 120px at 20% 30%, rgba(237,28,36,.9), transparent 70%),
+      radial-gradient(160px 140px at 80% 20%, rgba(124,58,237,.8), transparent 70%),
+      radial-gradient(160px 140px at 60% 100%, rgba(6,182,212,.6), transparent 70%), #07070B; }
+  .clay .swatch { color:#1F1B2E; background:#FFE3D6; box-shadow: inset -8px -10px 18px rgba(214,120,90,.25), inset 8px 10px 18px rgba(255,255,255,.8); }
+  .editorial .swatch { color:#fff; background:#0B0B0C; border-bottom:6px solid var(--red); }
+  .brutal .swatch { color:#000; background:#FFD400; border:4px solid #000; box-shadow:inset -10px -10px 0 #ED1C24; text-transform:uppercase; }
+  .mode { font-size:13px; color:var(--mute); }
+  .mode a { color:var(--ink); font-weight:600; }
+  .body { padding:18px 18px 20px; display:flex; flex-direction:column; gap:12px; flex:1; }
+  .body p { margin:0; color:var(--mute); font-size:14.5px; }
+  .links { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:auto; }
+  .links a { text-decoration:none; color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:9px 14px; font-size:14px; font-weight:600; text-align:center; }
+  .links a:first-child { background:var(--red); border-color:var(--red); color:#fff; }
+  .links a:hover { border-color:var(--ink); }
+  .links a:focus-visible { outline:2px solid var(--red); outline-offset:2px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/divo/divo-wordmark.png" alt="Divo">
+  <h1>Four directions for the Divo website</h1>
+  <p>Same pages and same copy in each. Home, Brands, Creators and one case study.</p>
+</header>
+<main>
+  <section class="card glass">
+    <div class="swatch">A. Glass</div>
+    <div class="body">
+      <p>Dark and cinematic. Frosted panels over moving colour.</p>
+      <p class="mode">Open in <a href="glass/index.html?theme=dark">dark</a> or <a href="glass/index.html?theme=light">light</a>. The switch is in the top bar.</p>
+      <div class="links">
+        <a href="glass/index.html">Home</a><a href="glass/brands.html">Brands</a>
+        <a href="glass/creators.html">Creators</a><a href="glass/case-study.html">Case study</a>
+      </div>
+    </div>
+  </section>
+  <section class="card clay">
+    <div class="swatch">B. Clay</div>
+    <div class="body">
+      <p>Light and playful. Soft, rounded, colourful shapes.</p>
+      <div class="links">
+        <a href="clay/index.html">Home</a><a href="clay/brands.html">Brands</a>
+        <a href="clay/creators.html">Creators</a><a href="clay/case-study.html">Case study</a>
+      </div>
+    </div>
+  </section>
+  <section class="card editorial">
+    <div class="swatch">C. Editorial</div>
+    <div class="body">
+      <p>Black, white and Divo red. Very large type.</p>
+      <div class="links">
+        <a href="editorial/index.html">Home</a><a href="editorial/brands.html">Brands</a>
+        <a href="editorial/creators.html">Creators</a><a href="editorial/case-study.html">Case study</a>
+      </div>
+    </div>
+  </section>
+  <section class="card brutal">
+    <div class="swatch">D. Brutal</div>
+    <div class="body">
+      <p>Thick outlines, hard shadows, loud flat colour.</p>
+      <div class="links">
+        <a href="brutal/index.html">Home</a><a href="brutal/brands.html">Brands</a>
+        <a href="brutal/creators.html">Creators</a><a href="brutal/case-study.html">Case study</a>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divo for Brands</title>
+<meta name="theme-color" content="#07070B">
+<script>
+(function () {
+  var t = null;
+  var m = location.search.match(/[?&]theme=(light|dark)/);
+  try { if (m) { t = m[1]; localStorage.setItem("divo-glass-theme", t); } else { t = localStorage.getItem("divo-glass-theme"); } } catch (e) { if (m) t = m[1]; }
+  document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
+})();
+</script>
+<link rel="icon" href="../assets/divo/divo-wordmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="brands" data-theme="brands">
+<div class="page">
+  <div class="aurora" aria-hidden="true"></div>
+  <header class="nav" id="nav"></header>
+  <main id="app"></main>
+  <footer class="footer" id="footer"></footer>
+</div>
+<noscript><p style="padding:120px 24px;color:#fff">This prototype needs JavaScript to show its content.</p></noscript>
+<script src="../shared/content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
